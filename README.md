@@ -1,76 +1,62 @@
 # Hi, I'm Muhammad Arslan
 
-I'm a student developer who learns by building. I enjoy turning ideas into working applications. That ranges from full-stack web platforms to Java and Python projects, and I'm currently strengthening my skills in backend development, software design, and data structures.
+I'm a student developer who learns by building. I enjoy turning ideas into working applications, ranging from full-stack web platforms to Java and Python projects, and I'm currently strengthening my skills in backend development, software design, and data structures.
 
-## About
-
-- Student developer focused on full-stack web development
-- Learning through real projects, not just tutorials
-- Working with Java (Spring Boot), Python, JavaScript, HTML/CSS, and SQL
 - Currently building [uni-lms](https://github.com/ch-arslanahmad/uni-lms)
 - Open to collaboration and learning opportunities
 
 ## Tech Stack
 
-**Languages:** Java (Spring Boot), Python, JS, Dart, SQL (SQLite, MySQL, PostgreSQL)  
-**Web:** React, Express  
-**Cloud & Tools:** Object Storage (SeaweedFS, AWS S3-compatible), GitHub Actions, DocQœur  
-**Mobile:** Flutter
+**Languages:** Java (Spring Boot), Python, JS, Dart, SQL (SQLite, MySQL, PostgreSQL)
+**Web:** React, Express
+**Backend & Cloud:** Spring Boot, PostgreSQL, Object Storage (SeaweedFS, AWS S3-compatible), GitHub Actions (CI/CD), Docker Compose
 
 ## Featured Projects
 
 [![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=ch-arslanahmad&repo=uni-lms)](https://github.com/ch-arslanahmad/uni-lms)
 
-| Project | Stack | Description |
-| --- | --- | --- |
-| **[uni-lms](https://github.com/ch-arslanahmad/uni-lms)** | React, Spring Boot, Object Storage, DocQœur, GitHub Actions | A university learning management system where students, instructors, and administrators share one platform for the full course lifecycle. |
-| **[campus-event-management](https://github.com/ch-arslanahmad/campus-event-management)** | React, Express, DocQœur, GitHub Actions | A full-stack platform for students to search, filter, and register for campus seminars, workshops, sports events, and competitions. |
-| **[recruitly](https://github.com/ch-arslanahmad/recruitly)** | React, Express | A job board where employers post roles and applicants search, filter, and apply. |
+| Project                                                                          | Stack                                                              | Description                                                                                                                                          |
+| -------------------------------------------------------------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **[uni-lms](https://github.com/ch-arslanahmad/uni-lms)**                         | React (TypeScript), Spring Boot (Java), PostgreSQL, Docker Compose | A university learning management system for students, instructors, and administrators to manage the full course lifecycle.                           |
+| **[backend](https://github.com/ch-arslanahmad/backend)**                         | Documentation                                                      | Learning and documentation for backend development, covering Node.js, Express, PostgreSQL, authentication, REST APIs, and production best practices. |
+| **[career-counselor-ai](https://github.com/ch-arslanahmad/career-counselor-ai)** | FastAPI, Python, SQL                                               | Web-based career counseling system to help students choose suitable university degrees based on interests and academic background.                   |
+| **[pods](https://github.com/ch-arslanahmad/pods)**                               | Python (FastAPI), SQLite, MCP, OAuth2.0                            | MCP-native memory server for AI agents to organize knowledge by project, session, and category. Self-hostable and open-source.                       |
 
 ## More Projects
 
-| Project | Stack | Description |
-| --- | --- | --- |
-| **[school_management_system_java](https://github.com/ch-arslanahmad/school_management_system_java)** | Java, SQLite, PDF generation | A console-based Java application for managing students, teachers, classes, and subjects, with SQLite storage and PDF reports. |
-| **[kanban-board](https://github.com/ch-arslanahmad/kanban-board)** | React | An interactive Kanban board with drag-and-drop columns and a responsive layout. |
-| **[pods](https://github.com/ch-arslanahmad/pods)** | MCP, TypeScript, GitHub Actions | An MCP-native memory server for organizing knowledge by project, session, and category. Self-hostable and open source. |
-| **[bolt-launcher](https://github.com/ch-arslanahmad/bolt-launcher)** | Linux, C++ | A Linux application launcher focused on speed, design, and customization. |
-| **[io.github.arslan.sysmon](https://github.com/ch-arslanahmad/io.github.arslan.sysmon)** | C++, Qt | A system monitor for the Omarchy desktop shell, tracking CPU, temperature, memory, disk, network, GPU, and processes. |
-| **[YOLO-RescueSim](https://github.com/ch-arslanahmad/YOLO-RescueSim)** | Python, ROS, Gazebo, YOLO | A ROS and Gazebo simulation where robots use lightweight YOLO for rescue-marker detection. |
-| **[web-dev](https://github.com/ch-arslanahmad/web-dev)** | HTML, CSS, JavaScript | Web development notes, examples, and exercises for HTML, CSS, and JavaScript fundamentals. |
-| **[app-dev](https://github.com/ch-arslanahmad/app-dev)** | Flutter, Native & Cross-Platform | Includes a [Flutter Dice app](https://github.com/ch-arslanahmad/app-dev/tree/main/projects/dice) project. |
+| Project                                                                                              | Stack                                               | Description                                                                                                                            |
+| ---------------------------------------------------------------------------------------------------- | --------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| **[campus-event-management](https://github.com/ch-arslanahmad/campus-event-management)**             | React, Spring Boot (Java), MySQL, Docker Compose    | Full-stack platform for students to search, filter, and register for campus events (seminars, workshops, sports).                      |
+| **[recruitly](https://github.com/ch-arslanahmad/recruitly)**                                         | React (TypeScript), Spring Boot (Java), SQLite, JWT | A job board for employers to post roles and applicants to search, filter, and apply.                                                   |
+| **[school_management_system_java](https://github.com/ch-arslanahmad/school_management_system_java)** | Java, SQLite, PDF generation                        | Console-based Java application for managing students, teachers, classes, and subjects with CRUD operations and PDF reports.            |
+| **[kanban-board](https://github.com/ch-arslanahmad/kanban-board)**                                   | HTML, CSS, JS                                       | Interactive Kanban board with drag-and-drop columns and responsive design.                                                             |
+| **[app-dev](https://github.com/ch-arslanahmad/app-dev)**                                             | Flutter                                             | Includes a [Flutter Dice app](https://github.com/ch-arslanahmad/app-dev/tree/main/projects/dice) for rolling dice with a button click. |
+| **[YOLO-RescueSim](https://github.com/ch-arslanahmad/YOLO-RescueSim)**                               | Python, ROS, Gazebo, YOLO                           | ROS and Gazebo simulation for robots using lightweight YOLO to detect humans/rescue markers.                                           |
 
 ## Learning Notes
 
-### [🤖 AI Playbook](https://github.com/ch-arslanahmad/ai-playbook)
-Notes and guides on AI coding tools, workflows, and patterns.
-- **MCP (Model Context Protocol)**: In-depth guide on MCP architecture, setup for platforms like Claude Desktop and OpenCode, and popular servers such as Context7 and GitHub MCP.
-- **Skills**: How to create and use AI skills (markdown files that teach LLMs specific tasks). Includes curated repositories like ECC and awesome-opencode-skills.
-- **Platforms**: Setup and usage guides for OpenCode, OpenClaw, and slash commands.
-
-### [🗃️ Database](https://github.com/ch-arslanahmad/database)
-Comprehensive SQL and database notes.
-- **Relational Databases**: Tables, schema, keys, normalization, and relationships.
-- **SQL**: Core operations, constraints, JOINs, Views, Triggers, and Indexes.
-- **Advanced Topics**: Transactions (ACID), query optimization (N+1 problem), and SQLite/LibSQL guides.
-
-### [🖥️ Operating Systems](https://github.com/ch-arslanahmad/operating-systems)
-Notes on OS concepts, virtualization, and system administration.
-- **OS Concepts**: Basics, interrupts, I/O structure, OS structure, deadlocks, page faults, and security.
-- **Virtualization**: Virtual machines, containers, and VirtualBox setup.
-- **Linux**: Bash, filesystems, storage, and user management.
-- **Windows**: NTFS permissions, user management, WSL, and system utilities.
-- **Hardware**: BIOS/UEFI, bootable USBs, RAM installation, and disk diagnostics.
-- **Network & Identity**: Active Directory, domain join, MDM, and remote access (RDP/SSH/VPN).
-
-### [🧩 demo-repo](https://github.com/ch-arslanahmad/demo-repo)
-Learning Git, GitHub, and GitHub Actions with practical guides and examples.
+- **[AI Playbook](https://github.com/ch-arslanahmad/ai-playbook)**: MCP, AI skills, FastAPI, and agentic AI setups for coding workflows.
+- **[Database](https://github.com/ch-arslanahmad/database)**: SQL, relational databases, transactions, and query optimization.
+- **[Operating Systems](https://github.com/ch-arslanahmad/operating-systems)**: OS concepts, Linux, virtualization, WSL, and system administration.
+- **[demo-repo](https://github.com/ch-arslanahmad/demo-repo)**: Git, GitHub, and GitHub Actions for collaboration.
 
 ## Focus Areas
 
-- Full-stack web development
-- Backend and database fundamentals
-- System design
-- Object-oriented programming with Java (Spring Boot)
-- Data structures and algorithms
-- Writing clear, maintainable code
+My main focus is backend systems, with growing interest in system design, building along with AI and agent systems and full-stack applications. I'm keen to learn more about distributed systems, containerization, and cloud-native development.
+
+### Currently Learning
+
+- Kubernetes
+- Grafana K6
+- SeaweedFS (S3-compatible Object Storage)
+
+Later, I will learn the other AWS services: RDS, ECS, IAM, and CloudWatch
+
+## GitHub Stats
+
+![GitHub Contribution Graph](https://github-readme-stats.vercel.app/api?username=ch-arslanahmad&show_icons=true&theme=default)
+
+## Contact
+
+- **Email**: [ch.arslanahmad@gmail.com](mailto:ch.arslanahmad@gmail.com)
+- **LinkedIn**: [linkedin.com/in/ch-arslanahmad](https://www.linkedin.com/in/ch-arslanahmad)
